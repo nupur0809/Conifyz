@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:Arial; background:#f4f4f4; padding:20px;">
+
+<h2>User Details Form</h2>
+
+<form action="/submit" method="POST"
+      onsubmit="return validateForm()"
+      style="background:#fff; padding:20px; width:350px;">
+
+    <!-- Name -->
+    <label>Name:</label><br>
+    <input type="text" id="name" name="name" style="width:100%;"><br><br>
+
+    <!-- Email -->
+    <label>Email:</label><br>
+    <input type="email" id="email" name="email" style="width:100%;"><br><br>
+
+    <!-- Age -->
+    <label>Age:</label><br>
+    <input type="number" id="age" name="age" style="width:100%;"><br><br>
+
+    <!-- Gender -->
+    <label>Gender:</label><br>
+    <select id="gender" name="gender" style="width:100%;">
+        <option value="">Select</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select><br><br>
+
+    <!-- Message -->
+    <label>Message:</label><br>
+    <textarea id="message" name="message"
+              style="width:100%;"></textarea><br><br>
+
+    <p id="error" style="color:red;"></p>
+
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+function validateForm() {
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const age = document.getElementById("age").value;
+    const gender = document.getElementById("gender").value;
+
+    if (!name || !email || !age || !gender) {
+        document.getElementById("error").innerText =
+            "Please fill all required fields!";
+        return false;
+    }
+    return true;
+}
+</script>
+
+</body>
+</html>

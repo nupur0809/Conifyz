@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../Task1_2025"
+		},
+		{
+			"path": "../Task2_2025"
+		},
+		{
+			"path": "../Task3_2025"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../Task5_2025"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Task4_2025"
+	}
+}
